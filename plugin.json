@@ -1,0 +1,17 @@
+{
+  "name": "gro-international-market-expansion-test",
+  "displayName": "Low-Cost Paid Smoke Tests for New Geographic Market Expansion (Chạy thử nghiệm quảng cáo chi phí thấp để thăm dò thị trường quốc tế mới)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-international-market-expansion-test",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Low-Cost Paid Smoke Tests for New Geographic Market Expansion | Chạy thử nghiệm quảng cáo chi phí thấp để thăm dò thị trường quốc tế mới - Triển khai các chiến dịch thử nghiệm",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-international-market-expansion-test (Chạy thử nghiệm quảng cáo chi phí thấp để thăm dò thị trường quốc tế mới) to my current task",
+    "Validate inputs and checklist for gro-international-market-expansion-test"
+  ]
+}
